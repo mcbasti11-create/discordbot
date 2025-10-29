@@ -1,0 +1,16 @@
+{
+  "name": "ragepvp-bot-enhanced",
+  "version": "2.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "description": "Ein modularer Discord Bot mit Tickets, Leveln, Moderation, Logs & mehr (Slash Commands, discord.js v14).",
+  "scripts": {
+    "start": "node .",
+    "register": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.6.1",
+    "nanoid": "^5.0.7"
+  }
+}
