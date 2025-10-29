@@ -1,0 +1,10 @@
+Ticket #Ae6H-lt4 — Thema: test
+Erstellt: 2025-10-20T11:37:25.092Z
+Owner: 894601031529431040
+Geschlossen von: 894601031529431040
+Grund: Abgeschlossen
+---
+[20.10.2025, 13:37:25] RagePvP#3058: 🎟️ Ticket eröffnet von <@894601031529431040>.
+[20.10.2025, 13:37:46] RagePvP#3058: ✏️ Umbenannt zu **hallo**.
+[20.10.2025, 13:38:03] RagePvP#3058: ✅ Ticket zugewiesen an <@355816199612792833>.
+[20.10.2025, 13:38:15] RagePvP#3058: ✅ Ticket zugewiesen an <@894601031529431040>.
